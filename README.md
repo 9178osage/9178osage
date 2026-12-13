@@ -44,7 +44,7 @@
 
 ### 02 / Eugene Desk
 
-🗂️ 一个面向美国俄勒冈州尤金地区学生的多语书桌仪表盘，把每天要做的事、课程与校园资源集中在一个页面。
+🗂️ 一个面向美国俄勒冈州尤金地区学生的多语书桌仪表盘，把每天要做的事、课程与校园资源集中在一个页面。这个项目获得了 2026 年 Congressional App Challenge（美国国会应用程序挑战赛）俄勒冈州第 4 国会选区的优胜。
 
 - 今日待办、周课表、下一节课倒计时、天气，以及校园与城镇资源
 - 覆盖小学到大学四个学段和六种语言；无需账号，支持本地数据、GPA 估算和日历 / 图片导出
@@ -128,7 +128,7 @@ Osage です。中国出身で、現在はアメリカ・オレゴン州の高�
 
 ### 02 / Eugene Desk
 
-🗂️ オレゴン州ユージーンの学生向けに作った、多言語対応のデスク型ダッシュボードです。今日の予定、授業、地域やキャンパスの情報を一か所にまとめます。
+🗂️ オレゴン州ユージーンの学生向けに作った、多言語対応のデスク型ダッシュボードです。今日の予定、授業、地域やキャンパスの情報を一か所にまとめます。このプロジェクトは、2026 年の Congressional App Challenge でオレゴン州第 4 選挙区の受賞作品に選ばれました。
 
 - 今日のタスク、週間時間割、次の授業のカウントダウン、天気、校内・街の情報
 - 小学生から大学まで 4 つの学段と 6 言語に対応。ログイン不要でブラウザ内に保存し、GPA 見積もり、カレンダー・画像を書き出し可能
@@ -212,7 +212,7 @@ I'm especially drawn to pure mathematics. I'm learning algebra, number theory, a
 
 ### 02 / Eugene Desk
 
-🗂️ A multilingual student dashboard for Eugene, Oregon, bringing daily tasks, classes, and campus resources together in a warm desk-style interface.
+🗂️ A multilingual student dashboard for Eugene, Oregon, bringing daily tasks, classes, and campus resources together in a warm desk-style interface. The project won the 2026 Congressional App Challenge for Oregon's 4th Congressional District.
 
 - Today's tasks, weekly timetable, next-class countdown, weather, and campus / town resources
 - Four school levels and six languages; no login, browser-local data, GPA estimates, and calendar / image exports
