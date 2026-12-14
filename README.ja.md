@@ -6,89 +6,80 @@
 
 ## 自己紹介 🩵
 
-Osage です。中国出身で、現在はアメリカ・オレゴン州の高校に通っています。数学がいちばん好きで、物理や化学にも興味があります。浮かんだアイデアを、自分らしい小さな作品として形にするのが好きです。
+Osage です？たぶん。中国出身、いまはアメリカ・オレゴン州で高校生活やってます。数学オタク寄りで、物理と化学もつまみ食い中。変な思いつきが出たら、とりあえずサイトかツールにしてしまいます。
 
-> **個人サイト：** [homepage-197933.gitlab.io ↗](https://homepage-197933.gitlab.io/)
+> **個人サイト（本拠地）：** [homepage-197933.gitlab.io ↗](https://homepage-197933.gitlab.io/)
 
 <p align="center"><img src="assets/b6hrw112.webp" alt="雨の窓辺にある学習机。ノートパソコン、数学のノート、本、ヘッドホンが並ぶ。" width="560"></p>
 
-## 数学と興味 💜
+## 沼っているもの 💜
 
-とくに純粋数学に惹かれており、命題を少しずつ証明したり、アイデアどうしのつながりを見つけたり、議論を明確で厳密な形に整理したりすることを楽しんでいます。
-
-- **純粋数学の興味：** 代数、数論、解析学、そして証明そのものの構造
-- **自然科学：** 物理、化学、自然の法則に関わる問い
-- **学びの姿勢：** いずれも勉強中の分野であり、専門的な能力を主張するものではありません
+応用数学より断然「純粋数学」派——代数、数論、解析、あと証明そのものの組み方。関係なさそうな発想どうしがカチッと繋がって証明できた瞬間、脳汁がすごい。物理も化学もまだまだ素人ですが、考えるのが楽しいのでよし。
 
 <p align="center"><img src="assets/879ty4bg.jpg" alt="青紫と金色のマンデルブロ集合の図" width="420"></p>
 
-## 主なプロジェクト 🔷
+## 作ったもの 🔷
 
 ### 01 / Weather Observation Station · 稲葉曇
 
-🌧️ **稲葉曇 / inabakumori** さんのために制作した非公式の多言語ファンサイトです。楽曲資料、音楽の出典、クリエイターの近況をまとめています。
+🌧️ 愛だけで作った **稲葉曇 / inabakumori** さんの非公式・3 言語ファンサイト。
 
-- 中国語・英語・日本語に対応した楽曲ライブラリ。検索・絞り込み、ブラウザー内のお気に入り保存に加え、更新情報、イラストギャラリー、音楽リンクを掲載
-- アカウント機能、メッセージウォール、ライト / ダークテーマの切り替えに対応
+- 中・英・日の楽曲データ、近況まとめ、イラストギャラリー、音楽リンクを全部詰め込み
+- 検索・絞り込み、ローカルお気に入り、アカウント、メッセージウォール、テーマ切替つき
 
-**[サイトを見る ↗](https://osagechan.top/)** · [GitHub リポジトリ](https://github.com/9178osage/inabakumori-site)
+**[観測所へ飛び込む ↗](https://osagechan.top/)** · [GitHub リポジトリ](https://github.com/9178osage/inabakumori-site)
 
 <p align="center"><a href="https://osagechan.top/"><img src="assets/6kmm14t6.png" alt="Weather Observation Station の日本語ホーム画面" width="640"></a></p>
 
-<sub>個人で制作した非公式のファンプロジェクトです。稲葉曇さん、イラスト制作者、関連する公式レーベルやプラットフォームとは関係ありません。</sub>
+<sub>個人の趣味全開サイトです。稲葉曇さん・絵師さん・公式とは無関係。</sub>
 
 ---
 
 ### 02 / Eugene Desk
 
-🗂️ オレゴン州ユージーンの学生向けに作った、多言語対応のデスク型ダッシュボードです。今日の予定、授業、キャンパス情報を一か所にまとめます。このプロジェクトは、2026 年の Congressional App Challenge でオレゴン州第 4 選挙区の受賞作品に選ばれました。
+🗂️ ユージーンの学生向け「これ 1 ページで生き延びる」時間割ダッシュボード。まさかの 2026 年 Congressional App Challenge オレゴン州第 4 選挙区で受賞しました。
 
-- 今日のタスク、週間時間割、次の授業までのカウントダウン、天気、キャンパス・街の情報を統合
-- 小学校・中学校・高校・大学の 4 段階と 6 言語に対応。ログイン不要でデータは現在のブラウザーに保存され、GPA の見積もりやカレンダー・時間割画像の書き出しにも対応
+- 今日のタスク、週間時間割、次の授業カウントダウン、天気、キャンパス情報をまとめて表示
+- 小・中・高・大＋6 言語対応。ログイン不要でブラウザー内保存、GPA 見積もりやカレンダー・時間割画像の書き出しもできます
 
-**[デモを見る ↗](https://eugene-desk.vercel.app/)** · [GitHub リポジトリ](https://github.com/9178osage/13th-desk)
+**[触ってみる ↗](https://eugene-desk.vercel.app/)** · [GitHub リポジトリ](https://github.com/9178osage/13th-desk)
 
 <p align="center"><a href="https://eugene-desk.vercel.app/"><img src="assets/eugene-desk-desktop.png" alt="Eugene Desk の英語版デスクトップ画面" width="640"></a></p>
 
-<sub>GPA は参考値であり、正式な成績は学校の記録をご確認ください。カレンダーや営業時間なども各機関の公式情報をご確認ください。</sub>
+<sub>GPA はあくまで目安。正確な予定は各学校の公式を見てください。</sub>
 
 ---
 
 ### 03 / 小辫子酱 · Codex Desktop Pet
 
-🐾 Codex をモチーフにした非公式のデスクトップペットです。かわいいキャラクター、オリジナルアニメーション、動作デモ、ダウンロード用素材パックを収録しています。
+🐾 Codex モチーフのキャラがデスクトップをうろちょろする非公式ペット。オリジナルアニメ＆素材パック付き。
 
-- オリジナルのキャラクターアニメーションと、直接見られる MP4 の動作デモ
-- そのままダウンロードできるデスクトップペット用素材パック
-
-**[v1.0.0 をダウンロード ↗](https://github.com/9178osage/xiaobianzijiang-codex-pet/releases/tag/v1.0.0)** · [デモを見る](https://github.com/9178osage/xiaobianzijiang-codex-pet/blob/main/xiaodai-actions.mp4) · [GitHub リポジトリ](https://github.com/9178osage/xiaobianzijiang-codex-pet)
+**[v1.0.0 を持ち帰る ↗](https://github.com/9178osage/xiaobianzijiang-codex-pet/releases/tag/v1.0.0)** · [動きを見る](https://github.com/9178osage/xiaobianzijiang-codex-pet/blob/main/xiaodai-actions.mp4) · [GitHub リポジトリ](https://github.com/9178osage/xiaobianzijiang-codex-pet)
 
 <p align="center"><a href="https://github.com/9178osage/xiaobianzijiang-codex-pet"><img src="assets/d4v8h2m5.png" alt="小辫子酱デスクトップペットの白黒キャラクター" width="260"></a></p>
 
-<sub>個人が制作した非公式のファン作品で、OpenAI の公式製品ではありません。OpenAI との関係や公認を示すものでもありません。</sub>
+<sub>ただのファン作品です。OpenAI とは 1 ミリも関係ありません。</sub>
 
-### その他のプロジェクト
+### ついでに作った小物たち
 
-- **[落片 · Luopian](https://github.com/9178osage/luopian)** — YouTube・Bilibili 動画や通常のファイル直リンクをローカル保存できるダウンローダー。macOS / Windows デクトップ版と CLI に対応（`yt-dlp` と `ffmpeg` を利用）
-- **[今日运势 · Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — macOS / Windows 端末向けの完全オフライン中国語おみくじ CLI。Python 標準ライブラリのみで動作し、短冊・詳細占い・今日の小さな行動・二択選びに対応（娯楽目的、データはローカル保存のみ）
-- **[优化脚本 · Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — ブラウザー用ユーザースクリプト集（`.user.js`）。`diorhc/YTP` 由来の YouTube+、Safari 向け YouTube CPU Tamer、BetterX、テキスト選択コピー支援を収録（各スクリプトの作者・ライセンスはファイル冒頭に記載）
+- **[落片 · Luopian](https://github.com/9178osage/luopian)** — YouTube・Bilibili・直リンクをローカルに回収するダウンローダー。macOS / Windows アプリも CLI もあります（中身は `yt-dlp` と `ffmpeg` が奮闘）
+- **[今日运势 · Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — ターミナルで毎日オフライン占いできる中国語おみくじ CLI（Python 標準ライブラリのみ）。短冊・詳細占い・今日の小さな行動・優柔不断向け二択ガチャ付き（完全ネタ用、データはローカル完結）
+- **[优化脚本 · Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — サイトの使い勝手が気に入らなくて改造・収集したユーザースクリプト集（`diorhc/YTP` ベースの YouTube+、Safari 省電力、BetterX、コピペ禁止解除など。作者・ライセンスは各ファイル冒頭へ）
 
-## プロジェクトの作り方 ✨
+## 作り方 ✨
 
-アイデア、機能要件、デザイン方針は主に自分で決めています。コードの大半は AI の支援によって生成され、実際に使う・試す・フィードバックする・改良を重ねる作業は自分が担当します。コードの確認には、異なる AI モデルを使うこともあります。
+正直に言うと、妄想・機能・デザインは自分担当で、コードはほぼ AI に丸投げしています。自分でひたすら触ってダメ出しして、別モデル同士でバグ探しまでさせていますが——まあ普通にバグは残ります。過信禁物。
 
-こうした確認は問題の発見に役立ちますが、**コードが絶対に安全で、完全にエラーがないことを保証するものではありません**。
+## ずっと聴いてる曲 🎵
 
-## 音楽 🎵
-
-Vocaloid が好きで、とくに **稲葉曇 / inabakumori** さんと **DECO\*27** さんの曲をよく聴いています。
+ボカロ中毒気味。耳の大半は **稲葉曇 / inabakumori** さんと **DECO\*27** さんに占領されてます。
 
 <p align="center"><img src="assets/jk2pd748.webp" alt="DECO*27 のロゴ" width="130"> &nbsp; <img src="assets/h4e688wh.webp" alt="人物の脚を描いたモノクロのイラスト" width="130"></p>
 
-<sub>個人の好みを紹介しているだけです。公式なコラボや権利の許諾を示すものではなく、音楽配信サービスでもありません。</sub>
+<sub>推し語りだけで公式とは無関係。ここで曲は流れません。</sub>
 
-## 連絡と応援 💛
+## 連絡・応援 💛
 
-プロジェクトへの質問や改善案は、各リポジトリの Issues へお願いします。使ってみること、役立つ意見を伝えること、気に入ったリポジトリへ Star を付けることが、大きな応援になります。
+バグ発見や面白アイデアは各リポジトリの Issues へどうぞ。遊んでくれたり Star を押してもらえると小躍りします。
 
-<sub>プライバシーを守るため、メールアドレスや個人用のメッセージング ID はここには載せていません。</sub>
+<sub>身バレ防止のため、メールや連絡先 ID は置いていません。</sub>
