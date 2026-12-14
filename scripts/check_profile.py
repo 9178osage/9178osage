@@ -29,6 +29,9 @@ REQUIRED_LINKS = (
     "https://github.com/9178osage/xiaobianzijiang-codex-pet",
     "https://github.com/9178osage/xiaobianzijiang-codex-pet/blob/main/xiaodai-actions.mp4",
     "https://github.com/9178osage/xiaobianzijiang-codex-pet/releases/tag/v1.0.0",
+    "https://github.com/9178osage/luopian",
+    "https://github.com/9178osage/daily-fortune",
+    "https://github.com/9178osage/optimized-scripts",
 )
 ALLOWED_TAGS = {"p", "strong", "a", "img", "h1", "em", "br", "sub", "details", "summary"}
 

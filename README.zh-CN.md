@@ -67,7 +67,11 @@
 
 <sub>个人非官方粉丝作品，不是 OpenAI 的官方产品，与 OpenAI 无关联，也未获其认可。</sub>
 
-> **其他小工具：** [落片 · Luopian](https://github.com/9178osage/luopian) — 基于 `yt-dlp` 与 `gallery-dl` 的链接式下载任务整理工具。
+### 更多项目
+
+- **[落片 · Luopian](https://github.com/9178osage/luopian)** — 本地视频与直链下载工具，支持 YouTube、哔哩哔哩视频和普通文件直链，提供 macOS / Windows 桌面版与命令行（基于 `yt-dlp` 与 `ffmpeg`）
+- **[今日运势 · Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — 面向 macOS / Windows 终端的离线中文娱乐抽签工具，仅用 Python 标准库、零第三方依赖，支持短签、详卦、今日小事与二选一（仅供娱乐，数据仅保存在本机）
+- **[优化脚本 · Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — 浏览器用户脚本合集（`.user.js`），收录基于 `diorhc/YTP` 的 YouTube+ 优化版、YouTube CPU Tamer（Safari 优化版）、BetterX 与网页文本选中复制脚本（各脚本作者与许可详见文件头）
 
 ## 我如何做项目 ✨
 

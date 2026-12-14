@@ -84,7 +84,11 @@
 
 <sub>个人非官方粉丝作品，不是 OpenAI 的官方产品，与 OpenAI 无关联，也未获其认可。</sub>
 
-> **其他小工具：** [落片 · Luopian](https://github.com/9178osage/luopian) — 基于 `yt-dlp` 与 `gallery-dl` 的链接式下载任务整理工具。
+### 更多项目
+
+- **[落片 · Luopian](https://github.com/9178osage/luopian)** — 本地视频与直链下载工具，支持 YouTube、哔哩哔哩视频和普通文件直链，提供 macOS / Windows 桌面版与命令行（基于 `yt-dlp` 与 `ffmpeg`）
+- **[今日运势 · Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — 面向 macOS / Windows 终端的离线中文娱乐抽签工具，仅用 Python 标准库、零第三方依赖，支持短签、详卦、今日小事与二选一（仅供娱乐，数据仅保存在本机）
+- **[优化脚本 · Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — 浏览器用户脚本合集（`.user.js`），收录基于 `diorhc/YTP` 的 YouTube+ 优化版、YouTube CPU Tamer（Safari 优化版）、BetterX 与网页文本选中复制脚本（各脚本作者与许可详见文件头）
 
 ## 我如何做项目 ✨
 
@@ -174,7 +178,11 @@ Osage です。中国出身で、現在はアメリカ・オレゴン州の高�
 
 <sub>個人が制作した非公式のファン作品で、OpenAI の公式製品ではありません。OpenAI との関係や公認を示すものでもありません。</sub>
 
-> **その他のツール：** [落片 · Luopian](https://github.com/9178osage/luopian) — `yt-dlp` と `gallery-dl` を使ったリンク単位のダウンロード整理ツール。
+### その他のプロジェクト
+
+- **[落片 · Luopian](https://github.com/9178osage/luopian)** — YouTube・Bilibili 動画や通常のファイル直リンクをローカル保存できるダウンローダー。macOS / Windows デクトップ版と CLI に対応（`yt-dlp` と `ffmpeg` を利用）
+- **[今日运势 · Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — macOS / Windows 端末向けの完全オフライン中国語おみくじ CLI。Python 標準ライブラリのみで動作し、短冊・詳細占い・今日の小さな行動・二択選びに対応（娯楽目的、データはローカル保存のみ）
+- **[优化脚本 · Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — ブラウザー用ユーザースクリプト集（`.user.js`）。`diorhc/YTP` 由来の YouTube+、Safari 向け YouTube CPU Tamer、BetterX、テキスト選択コピー支援を収録（各スクリプトの作者・ライセンスはファイル冒頭に記載）
 
 ## プロジェクトの作り方 ✨
 
@@ -264,7 +272,11 @@ I'm especially drawn to pure mathematics. Working through a statement, finding c
 
 <sub>A personal fan creation; not an official OpenAI product, and not affiliated with or endorsed by OpenAI.</sub>
 
-> **Also:** [Luopian](https://github.com/9178osage/luopian) — a link-driven downloader for videos, posts, and Pixiv pages built around `yt-dlp` and `gallery-dl`.
+### More projects
+
+- **[Luopian](https://github.com/9178osage/luopian)** — A local downloader for YouTube, Bilibili, and direct file links with macOS / Windows desktop apps and a CLI, built on `yt-dlp` and `ffmpeg`
+- **[Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — An offline Chinese fortune-slip CLI for macOS and Windows terminals using only the Python standard library, with daily slips, full readings, a daily small task, and a two-option picker (for entertainment only; all data stays local)
+- **[Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — A collection of browser userscripts (`.user.js`), including a YouTube+ build derived from `diorhc/YTP`, Safari YouTube CPU Tamer, BetterX, and a web text-copy helper (original authors and licenses are listed in each script header)
 
 ## How I build ✨
 

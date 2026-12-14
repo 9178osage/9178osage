@@ -101,15 +101,18 @@ git diff --check
 
 ## 资料核验记录
 
-核验日期：**2026-11-18 UTC**。以下为当时读取的公开项目资料，不代表后续功能永不变化。
+核验日期：**2026-11-18 UTC**（**2026-12-13 PST** 补充核验其余公开项目仓库）。以下为当时读取的公开项目资料，不代表后续功能永不变化。
 
 | 项目 | 固定版本来源 | 本次采用的信息与限制 |
 | --- | --- | --- |
 | Weather Observation Station | [README](https://github.com/9178osage/inabakumori-site/blob/aa54b0fdd9b111db196c724247f017b85d34ec3e/README.md) | 非官方多语粉丝网站；歌曲资料与检索、浏览器内收藏、整理后的创作者动态、插画、中英日界面、账号、留言墙和主题切换。动态不是实时完整信息流。 |
 | Eugene Desk | [README](https://github.com/9178osage/13th-desk/blob/a98680c8708dad1f56f2f946e4ee44e934716f61/README.md) | 尤金学生书桌仪表盘；待办、课表、校园与城镇资源、天气、六种语言、GPA 估算、日历和图片导出。无需登录，状态保存在当前浏览器；GPA 和地方信息分别保留估算与以官方来源为准的说明。 |
 | 小辫子酱 | [README](https://github.com/9178osage/xiaobianzijiang-codex-pet/blob/4b2e4609346b462b5f679c59014cd0b9a9aaa308/README.md) · [v1.0.0](https://github.com/9178osage/xiaobianzijiang-codex-pet/releases/tag/v1.0.0) | 非官方 Codex 灵感桌宠；自定义动画、可爱角色、MP4 动作演示和可下载资源包。没有把资源包描述为经过验证的安装程序或官方 OpenAI 产品。 |
+| 落片 · Luopian | [README](https://github.com/9178osage/luopian/blob/910c25f84a3ae3a234b4954589d2bc4c593d5cc1/README.md) | 本地视频与文件直链下载工具，支持 YouTube、哔哩哔哩视频和普通文件直链，提供 macOS / Windows 桌面版与 CLI（基于 `yt-dlp` 与 `ffmpeg`，可选 `aria2`）。 |
+| 今日运势 · Daily Fortune CLI | [README](https://github.com/9178osage/daily-fortune/blob/25a4552204d85bf9eae7fd423b822bf3e2b7ab5d/README.md) | 离线 macOS / Windows 终端中文娱乐抽签工具，仅用 Python 3.11+ 标准库、无第三方依赖；支持短签、详卦、今日小事与二选一；注明仅供娱乐、数据仅保存在本机。 |
+| 优化脚本 · Optimized Scripts | [README](https://github.com/9178osage/optimized-scripts/blob/b7e0c815648ec87549686bef4f00fa41091bc0cb/README.md) | 浏览器用户脚本合集（`.user.js`），包含源自 `diorhc/YTP` 的 YouTube+ 优化版、Safari 版 YouTube CPU Tamer、BetterX 与文本选中复制脚本；各自作者与许可保留在脚本文件头中说明。 |
 
-精选项目只保留以上三个，并按此顺序展示。没有添加性能数字、用户规模、奖项、学术成果、开发资历或安全保证。Eugene Desk 使用从公开在线演示截取的 1280×800 真实桌面首页，不使用合成图片或虚构数据。
+带预览图的精选项目保持 `01`–`03` 以上三个并按此顺序展示，其余三个工具与脚本仓库列于「更多项目」中，覆盖当前账号下全部公开项目仓库。没有添加性能数字、用户规模、奖项（除经核实的 Eugene Desk 获奖记录）、学术成果、开发资历或安全保证。Eugene Desk 使用从公开在线演示截取的 1280×800 真实桌面首页，不使用合成图片或虚构数据。
 
 个人介绍来自用户提供、授权用于主页的资料，并非外部身份认证。只公开国家与州级位置，不公开具体学校、法律或移民身份等信息。为减少隐私暴露，主页不再直接公开邮箱地址、QQ 号码或即时通讯账号。
 

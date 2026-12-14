@@ -67,7 +67,11 @@ Osage です。中国出身で、現在はアメリカ・オレゴン州の高�
 
 <sub>個人が制作した非公式のファン作品で、OpenAI の公式製品ではありません。OpenAI との関係や公認を示すものでもありません。</sub>
 
-> **その他のツール：** [落片 · Luopian](https://github.com/9178osage/luopian) — `yt-dlp` と `gallery-dl` を使ったリンク単位のダウンロード整理ツール。
+### その他のプロジェクト
+
+- **[落片 · Luopian](https://github.com/9178osage/luopian)** — YouTube・Bilibili 動画や通常のファイル直リンクをローカル保存できるダウンローダー。macOS / Windows デクトップ版と CLI に対応（`yt-dlp` と `ffmpeg` を利用）
+- **[今日运势 · Daily Fortune CLI](https://github.com/9178osage/daily-fortune)** — macOS / Windows 端末向けの完全オフライン中国語おみくじ CLI。Python 標準ライブラリのみで動作し、短冊・詳細占い・今日の小さな行動・二択選びに対応（娯楽目的、データはローカル保存のみ）
+- **[优化脚本 · Optimized Scripts](https://github.com/9178osage/optimized-scripts)** — ブラウザー用ユーザースクリプト集（`.user.js`）。`diorhc/YTP` 由来の YouTube+、Safari 向け YouTube CPU Tamer、BetterX、テキスト選択コピー支援を収録（各スクリプトの作者・ライセンスはファイル冒頭に記載）
 
 ## プロジェクトの作り方 ✨
 
