@@ -174,8 +174,7 @@ def check_local():
                 external.add(link)
                 continue
             if parts.scheme == "mailto":
-                if parts.path != "throne-uplift.3b@icloud.com":
-                    errors.append(f"{path.name}: unexpected email address")
+                errors.append(f"{path.name}: direct email links must not be public")
                 continue
             if parts.scheme or parts.netloc:
                 errors.append(f"{path.name}: unsupported URL: {link}")
